@@ -388,11 +388,13 @@
       "id": "demo-4",
       "type": "project",
       "title": "ангарида: место, где тебе рады",
-      "date": "",
+      "date": "16.11,2027",
       "demo": false,
       "cover": {
         "kind": "image",
-        "src": "",
+        "src": "https://media-circle.ru/media/ddbdb6274852f3d6df7abc4b92d6a201e4ff6701.png",
+        "path": "media/ddbdb6274852f3d6df7abc4b92d6a201e4ff6701.png",
+        "filename": "6ar.png",
         "alt": ""
       },
       "summary": "Аудиовизуальный перформанс Медиакружка в Красноярске в рамках выставки «Ангарида: место, где тебе рады». Работа со звуком и генеративной графикой.",
@@ -403,9 +405,88 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "Совсем скоро тут будет информация.",
+          "text": "\nВ основе работы арт-группы «ГРЯЗНОВЫ и КАБАЯШИ».Куратор Полина Суздалева / PolaiokМузыка: lielielie (Алексей Акимов)Визуал: Инна Шестакова\n\n",
           "style": {},
-          "richHTML": "Совсем скоро тут будет информация."
+          "richHTML": "<div>\n<div><span>В основе работы&nbsp;</span><a href=\"https://t.me/ag_gryaznovs\" target=\"_blank\" rel=\"noopener noreferrer\">арт-группы «ГРЯЗНОВЫ и КАБАЯШИ»</a>.</div><div>Куратор <a href=\"https://t.me/polaiok\" target=\"_blank\" rel=\"noopener noreferrer\">Полина Суздалева / Polaiok</a></div><div><span>Музыка: <a href=\"https://t.me/lielielive\" target=\"_blank\" rel=\"noopener noreferrer\">lielielie</a> (</span><span>Алексей Акимов</span><span>)</span></div><div><span>Визуал: <a href=\"https://t.me/et0church\" target=\"_blank\" rel=\"noopener noreferrer\">Инна Шестакова</a></span></div>\n\n</div>"
+        },
+        {
+          "kind": "image",
+          "text": "",
+          "src": "https://media-circle.ru/media/c06548ec8f1d63c52d4b85b421b07c947b1e513b.png",
+          "url": "",
+          "style": {},
+          "path": "media/c06548ec8f1d63c52d4b85b421b07c947b1e513b.png",
+          "filename": "vlcsnap-2026-11-28-19h19m02s526.png",
+          "alt": ""
+        },
+        {
+          "kind": "text",
+          "text": "Основой аудиовизуального перформанса стали произведения арт-группы «ГРЯЗНОВЫ и КАБАЯШИ», использованные в качестве исходного материала для создания генеративной графики и экспериментального звука.Одним из методов работы стало алгоритмическое преобразование живописных произведений в спектрограммы с последующим синтезом звука. Цветовые и композиционные характеристики картин определяли структуру получаемого звукового материала.Визуальное сходство спектрограмм с геологическими разрезами связывает технологический метод перформанса с тематикой выставки.",
+          "src": "",
+          "url": "",
+          "style": {},
+          "richHTML": "<p><span>Основой аудиовизуального перформанса стали произведения арт-группы «ГРЯЗНОВЫ и КАБАЯШИ», использованные в качестве исходного материала для создания генеративной графики и экспериментального звука.</span></p><p><span>Одним из методов работы стало алгоритмическое преобразование живописных произведений в спектрограммы с последующим синтезом звука. Цветовые и композиционные характеристики картин определяли структуру получаемого звукового материала.</span></p><p><span>Визуальное сходство спектрограмм с геологическими разрезами связывает технологический метод перформанса с тематикой выставки.</span></p><p></p>"
+        },
+        {
+          "kind": "image",
+          "text": "",
+          "src": "https://media-circle.ru/media/6b0992a209015ca49f260e1b689c2f580d77f4f6.png",
+          "url": "",
+          "style": {},
+          "path": "media/6b0992a209015ca49f260e1b689c2f580d77f4f6.png",
+          "filename": "vlcsnap-2026-11-28-19h16m43s952.png",
+          "alt": ""
+        },
+        {
+          "kind": "image",
+          "text": "",
+          "src": "https://media-circle.ru/media/e0407cc394865a65fa5e1bbfbc9edf7ed07abe14.png",
+          "url": "",
+          "style": {},
+          "path": "media/e0407cc394865a65fa5e1bbfbc9edf7ed07abe14.png",
+          "filename": "vlcsnap-2026-11-28-19h17m16s006.png",
+          "alt": ""
+        },
+        {
+          "kind": "gallery",
+          "text": "",
+          "src": "",
+          "url": "",
+          "items": [
+            {
+              "kind": "image",
+              "src": "https://media-circle.ru/media/4a5882a21895c628e85a73c742072e4783ab02c5.png",
+              "path": "media/4a5882a21895c628e85a73c742072e4783ab02c5.png",
+              "filename": "vlcsnap-2026-11-28-19h19m52s695.png",
+              "alt": ""
+            },
+            {
+              "kind": "image",
+              "src": "https://media-circle.ru/media/c33dd6cb10f2e4e3065336abb9d1a8fb8ee98745.png",
+              "path": "media/c33dd6cb10f2e4e3065336abb9d1a8fb8ee98745.png",
+              "filename": "vlcsnap-2026-11-28-19h20m13s794.png",
+              "alt": ""
+            },
+            {
+              "kind": "image",
+              "src": "https://media-circle.ru/media/9945e6306a864835b970b6ae1e3acd04f1f5f3ed.png",
+              "path": "media/9945e6306a864835b970b6ae1e3acd04f1f5f3ed.png",
+              "filename": "vlcsnap-2026-11-28-19h20m55s287.png",
+              "alt": ""
+            },
+            {
+              "kind": "image",
+              "src": "https://media-circle.ru/media/70bcbfc92d5c226db8021058a2c67984afe0fc58.png",
+              "path": "media/70bcbfc92d5c226db8021058a2c67984afe0fc58.png",
+              "filename": "vlcsnap-2026-11-28-19h21m12s851.png",
+              "alt": ""
+            }
+          ],
+          "columns": 2,
+          "mobileColumns": 1,
+          "gap": 12,
+          "ratio": "1/1",
+          "style": {}
         }
       ],
       "slug": "angarida"
