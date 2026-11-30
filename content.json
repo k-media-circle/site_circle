@@ -291,7 +291,7 @@
       "id": "demo-3",
       "type": "project",
       "title": "пустоту заполнит прощение",
-      "date": "",
+      "date": "07.10.2026",
       "demo": false,
       "cover": {
         "kind": "image",
@@ -319,9 +319,9 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "Стрит-арт, Мэппинг / 2026 Барелье: Алексей АкимовВидео: Инна Шестакова",
+          "text": "Стрит-арт, Мэппинг Барелье: Алексей АкимовВидео: Инна Шестакова",
           "style": {},
-          "richHTML": "<div>Стрит-арт, Мэппинг / 2026&nbsp;</div><div>Барелье: <a href=\"https://t.me/lielielive\" target=\"_blank\" rel=\"noopener noreferrer\">Алексей Акимов</a></div>Видео: <a href=\"https://t.me/et0church\" target=\"_blank\" rel=\"noopener noreferrer\">Инна Шестакова</a><br><br>"
+          "richHTML": "<div>Стрит-арт, Мэппинг&nbsp;</div><div>Барелье: <a href=\"https://t.me/lielielive\" target=\"_blank\" rel=\"noopener noreferrer\">Алексей Акимов</a></div>Видео: <a href=\"https://t.me/et0church\" target=\"_blank\" rel=\"noopener noreferrer\">Инна Шестакова</a><br><br>"
         },
         {
           "kind": "image",
