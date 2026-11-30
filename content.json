@@ -4,7 +4,7 @@
       "id": "demo-1",
       "type": "project",
       "title": "карст",
-      "date": "",
+      "date": "13.05.2026",
       "demo": false,
       "cover": {
         "kind": "image",
@@ -32,9 +32,9 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "\nВидеоарт / 2026 / Визуал: Инна Шестакова",
+          "text": "\nВидеоарт / Визуал: Инна Шестакова",
           "style": {},
-          "richHTML": "<p>\n<span>Видеоарт / 2026&nbsp;</span>/&nbsp;<span>Визуал: <a href=\"https://t.me/et0church\" target=\"_blank\" rel=\"noopener noreferrer\">Инна Шестакова</a></span></p>",
+          "richHTML": "<p>\n<span>Видеоарт /</span>&nbsp;<span>Визуал: <a href=\"https://t.me/et0church\" target=\"_blank\" rel=\"noopener noreferrer\">Инна Шестакова</a></span></p>",
           "mobileStyle": {}
         },
         {
