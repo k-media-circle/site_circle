@@ -201,9 +201,9 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "Перформанс / 2026 Музыка: lielielie (Алексей Акимов)Визуал: Инна Шестакова",
+          "text": "Аудиовизуальный перформанс  Музыка: lielielie (Алексей Акимов)Визуал: Инна Шестакова",
           "style": {},
-          "richHTML": "<span></span><span></span><span>Перформанс / 2026&nbsp;</span><div><span>Музыка: <a href=\"https://t.me/lielielive\" target=\"_blank\" rel=\"noopener noreferrer\">lielielie</a> (</span><span>Алексей Акимов</span><span>)</span></div><div><span>Визуал: <a href=\"https://t.me/et0church\" target=\"_blank\" rel=\"noopener noreferrer\">Инна Шестакова</a></span></div><div><span></span></div><span></span><span><br></span>"
+          "richHTML": "<span></span><span></span><span>Аудиовизуальный перформанс&nbsp;&nbsp;</span><div><span>Музыка: <a href=\"https://t.me/lielielive\" target=\"_blank\" rel=\"noopener noreferrer\">lielielie</a> (</span><span>Алексей Акимов</span><span>)</span></div><div><span>Визуал: <a href=\"https://t.me/et0church\" target=\"_blank\" rel=\"noopener noreferrer\">Инна Шестакова</a></span></div><div><span></span></div><span></span><span><br></span>"
         },
         {
           "kind": "image",
